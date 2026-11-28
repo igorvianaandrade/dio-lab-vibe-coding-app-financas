@@ -669,3 +669,5 @@ Interações com o Lovable
 Criar um prototipo para um app de finanças pessoais com base no seguinte PRD(Product Requirements Document): {PRD}
 
 Resultado final no Lovable: https://papo-do-bolso.lovable.app
+<img width="1895" height="803" alt="image" src="https://github.com/user-attachments/assets/5b66f9aa-6818-4bf2-8229-0aa7d525d432" />
+
