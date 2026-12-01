@@ -670,4 +670,6 @@ Criar um prototipo para um app de finanças pessoais com base no seguinte PRD(Pr
 
 Resultado final no Lovable: https://papo-do-bolso.lovable.app
 <img width="1895" height="803" alt="image" src="https://github.com/user-attachments/assets/5b66f9aa-6818-4bf2-8229-0aa7d525d432" />
+<img width="1891" height="550" alt="image" src="https://github.com/user-attachments/assets/18a64b98-5650-4fd5-ac55-a150ee3394ab" />
+
 
