@@ -131,11 +131,11 @@ Um dos diferenciais do projeto foi a estrutura das respostas da IA baseada em tr
 - Como Estou Indo?
 
 ### Exemplo de Conversa
-
+- Minha Situação Financeira Atual
 ![tela part 1](https://github.com/user-attachments/assets/7554ae50-da11-465b-9173-7d21d9ff3628)
-
+- Minha Situação Financeira Futura Ideal
 ![tela part 2](https://github.com/user-attachments/assets/89dbf9ae-d158-4662-af10-ebeee8e7e19e)
-
+- Como Estou Indo?
 ![tela part 3](https://github.com/user-attachments/assets/74ec900f-65f5-400d-a498-029e6b14695a)
 
 ---
