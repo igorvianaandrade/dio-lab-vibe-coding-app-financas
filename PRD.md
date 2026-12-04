@@ -672,4 +672,97 @@ Resultado final no Lovable: https://papo-do-bolso.lovable.app
 <img width="1895" height="803" alt="image" src="https://github.com/user-attachments/assets/5b66f9aa-6818-4bf2-8229-0aa7d525d432" />
 <img width="1891" height="550" alt="image" src="https://github.com/user-attachments/assets/18a64b98-5650-4fd5-ac55-a150ee3394ab" />
 
+<img width="1650" height="703" alt="image" src="https://github.com/user-attachments/assets/9d7f2dcc-3814-459b-8444-9a1165706ca0" />
+
+<img width="1722" height="862" alt="image" src="https://github.com/user-attachments/assets/fe969b65-50c4-4034-ba32-2b28dfef1355" />
+
+<img width="1702" height="868" alt="image" src="https://github.com/user-attachments/assets/7d0f8cec-f1f0-46b6-9893-5c381522cdb1" />
+
+<img width="1752" height="847" alt="image" src="https://github.com/user-attachments/assets/951e774a-4d23-4b92-9e39-60ee9604cc18" />
+
+<img width="1877" height="855" alt="image" src="https://github.com/user-attachments/assets/fdd6a1a7-6587-4426-bfb5-96f1acdfb35e" />
+
+<img width="1767" height="856" alt="image" src="https://github.com/user-attachments/assets/65312216-b11e-460f-95c4-684084339b48" />
+
+<img width="1712" height="837" alt="image" src="https://github.com/user-attachments/assets/5f1b2f1c-1ccb-4978-b09f-76f3290d9c9d" />
+
+<img width="1613" height="508" alt="image" src="https://github.com/user-attachments/assets/ebe9242b-5ad7-4924-9c5b-80b087bd5ed2" />
+
+<img width="1696" height="811" alt="image" src="https://github.com/user-attachments/assets/6af53a0c-3b1a-4da2-b64a-6328ee658337" />
+
+<img width="1717" height="831" alt="image" src="https://github.com/user-attachments/assets/3ef562f3-db6f-45b5-bd71-947416dedd5f" />
+
+Gastos - Lançamentos:
+<img width="555" height="617" alt="image" src="https://github.com/user-attachments/assets/7191d073-a40c-49a9-a049-f71469f2b60e" />
+
+Mestas - Nova meta:
+
+<img width="556" height="552" alt="image" src="https://github.com/user-attachments/assets/677aa6f1-915b-41bc-b421-acece73e2918" />
+
+Alertas - Nova conta
+
+<img width="540" height="770" alt="image" src="https://github.com/user-attachments/assets/e553cb8c-6241-40e4-b0ee-e8e38605c7d4" />
+
+
+# Principais Funcionalidades
+
+## Assistente Financeiro com IA
+
+- Registro de receitas e despesas por conversa.
+- Respostas educativas e personalizadas.
+- Orientações financeiras em linguagem simples.
+
+## Gestão Financeira
+
+- Controle de entradas e saídas.
+- Histórico financeiro.
+- Categorização automática de gastos.
+
+## Dashboard Inteligente
+
+- Visão consolidada da situação financeira.
+- Modos Simplificado, Intermediário e Avançado.
+- Indicadores e evolução financeira.
+
+## Gestão de Metas
+
+- Reserva de emergência.
+- Planejamento para quitação de dívidas.
+- Objetivos financeiros personalizados.
+
+## Alertas Inteligentes
+
+- Contas próximas do vencimento.
+- Contas em atraso.
+- Acompanhamento de metas.
+
+## OCR Financeiro
+
+- Leitura automática de boletos, contas e notas fiscais.
+- Extração de valores, vencimentos e categorias.
+
+## Recomendações Personalizadas
+
+- Sugestões educacionais adaptadas ao perfil financeiro do usuário.
+- Conteúdo voltado para organização financeira e investimentos.
+
+## Reflexão
+
+### O que funcionou bem?
+Apesar do PRD ter sido muito longo apos ser refinado no Copilot, foi gerado, em apenas uma interação, um resultado satisfatório para realizar os testes nas funcionalidades.
+
+### O que não funcionou como o esperado?
+A IA não acompanha as informações geradas no sistema 100%, como o saldo atual na tela inicial e os gastos. 
+Ao realizar os pagamentos das metas, não são registrados os valores nos gastos do mês. O acompanhamento da pagina principal do app só exibe os dados do mês corrente, impossibilitando voltar as informações dos meses anteriores.  
+Algumas coisas ficaram pela metade durante a codificação no LOVABLE que são complexas para serem acompanhadas apenas pelo Vibecoding, como consequencia não há segurança na funcionalidade do APP 100%.
+
+### O que aprendeu sobre conversar com IAs?
+A IA me surpreendeu em relação a maneira com o Educador financeiro mostra segundo a estrutura de resposta: Minha Situação Financeira Atual; Minha Situação Financeira Futura Ideal; e Como Estou Indo? abaixo segue o exemplo das conversas:
+
+<img width="1577" height="852" alt="image" src="https://github.com/user-attachments/assets/7554ae50-da11-465b-9173-7d21d9ff3628" />
+
+<img width="1652" height="846" alt="image" src="https://github.com/user-attachments/assets/89dbf9ae-d158-4662-af10-ebeee8e7e19e" />
+
+<img width="1677" height="837" alt="image" src="https://github.com/user-attachments/assets/74ec900f-65f5-400d-a498-029e6b14695a" />
+
 
