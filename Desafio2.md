@@ -1,16 +1,13 @@
 Entendendo o Desafio
 Agora é a sua hora de praticar, aprender fazendo e tirar do papel uma ideia de negócio sua, até um produto digital no ar e pronto para testar com clientes de verdade.
-
-Nas Aulas, o Expert Bruno usa o ChatGPT como co-founder para escolher e validar a ideia, e o Lovable para construir o MVP de uma assinatura de ração e petiscos para pets. O negócio dele é o exemplo. O seu parte de uma dor que você conhece.
-
 O Que Criar
-Um MVP, o produto mínimo que prova a tese do negócio. No exemplo, a tese é que as pessoas assinam, e o MVP tem:
+Um MVP, o produto mínimo que prova a tese do negócio:
 
-Uma landing page que explica a proposta;
-Um formulário para a pessoa montar o próprio plano;
-O contato pelo WhatsApp, onde a venda se fecha;
-Um painel de administração com leads, clientes, entregas e lembretes.
-O resto pode ser manual no começo. O Expert fecha a venda no WhatsApp e manda o link de pagamento à mão. Marketplace e pagamento integrado ficam para depois que a tese se confirma.
+Uma landing page;
+Um formulário para a pessoa se cadastrar com o perfil financeiro("criar minha conta gratis");
+O contato com a IA que é um agente Educado Financeiro;
+Um painel de administração com perfil de usuário, metas, gastos, conversar e alertas/lembretes.
+O cadastro do perfik e os dados ode ser manual no começo. O Expert fecha a venda no WhatsApp e manda o link de pagamento à mão. Marketplace e pagamento integrado ficam para depois que a tese se confirma.
 
 Como Fazer
 Não existe repositório base. Você constrói do zero, em cinco passos:
