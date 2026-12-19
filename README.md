@@ -58,8 +58,9 @@ Criar um prototipo para um app de finanças pessoais com base no seguinte PRD(Pr
 
 ### Perfil do Usuário - Configuração Financeira
 
-![Perfil do Usuário - Inicio da tela](https://github.com/user-attachments/assets/6af53a0c-3b1a-4da2-b64a-6328ee658337)
-![Perfil do Usuário - fim da tela](https://github.com/user-attachments/assets/3ef562f3-db6f-45b5-bd71-947416dedd5f)
+<img width="1906" height="682" alt="image" src="https://github.com/user-attachments/assets/c91a43aa-8a16-4613-86e6-5e0aea868865" />
+<img width="1896" height="842" alt="image" src="https://github.com/user-attachments/assets/27de0aff-ec42-473e-b925-0727fcfba3e8" />
+
 
 ### Modal de Lançamento de Gastos
 ![Lançamento de Gastos](https://github.com/user-attachments/assets/7191d073-a40c-49a9-a049-f71469f2b60e)
