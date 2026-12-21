@@ -4,6 +4,8 @@
 **Segmento:** Educação Financeira e Tecnologia (Fintech)  
 **Objetivo:** Democratizar a educação financeira por meio de um assistente inteligente, acessível e personalizado.
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/06871443-54db-4241-87b4-d645f3b54911" />
+
 O modelo está organizado nos nove blocos do Business Model Canvas.
 
 ---
