@@ -20,6 +20,10 @@ https://github.com/igorvianaandrade/dio-lab-vibe-coding-app-financas/blob/main/P
 
 # 2. Interações com IA
 
+## BMC(Business Model Canvas)
+
+https://github.com/igorvianaandrade/dio-lab-vibe-coding-app-financas/blob/main/BMC.md 
+
 ## Prompt Utilizado no Lovable
 
 ```text
