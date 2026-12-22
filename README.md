@@ -58,7 +58,7 @@ Criar um prototipo para um app de finanças pessoais com base no seguinte PRD(Pr
 ![Metas](https://github.com/user-attachments/assets/5f1b2f1c-1ccb-4978-b09f-76f3290d9c9d)
 
 ### Alertas Inteligentes
-![Alertas Inteligentes](https://github.com/user-attachments/assets/ebe9242b-5ad7-4924-9c5b-80b087bd5ed2)
+![Alertas Inteligentes](https://github.com/user-attachments/assets/01163f5a-4308-4966-9a03-20ce50851409)
 
 ### Perfil do Usuário - Configuração Financeira
 
